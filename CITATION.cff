@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite this repository and USDA NASS as the original data source."
+type: dataset
+title: "Ag Data Stories: compiled U.S. agricultural statistics"
+version: "1.0.0"
+date-released: 2026-12-12
+license: CC-BY-4.0
+repository-code: "https://github.com/Ag-NR-DataIntelligence/ag-data-stories"
+authors:
+  - given-names: Ziwen
+    family-names: "LAST_NAME"
+    affiliation: "University of Florida, Institute of Food and Agricultural Sciences (UF/IFAS)"
+keywords:
+  - agricultural statistics
+  - farm structure
+  - Census of Agriculture
+  - USDA NASS
+  - Extension
+references:
+  - type: data
+    title: "Farms and Land in Farms (annual summaries and final estimates)"
+    authors:
+      - name: "USDA National Agricultural Statistics Service"
+  - type: data
+    title: "Census of Agriculture (1992–2022), U.S. Tables 1 and 2"
+    authors:
+      - name: "USDA National Agricultural Statistics Service"
