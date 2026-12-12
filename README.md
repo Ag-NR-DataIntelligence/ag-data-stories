@@ -8,7 +8,7 @@ Produced for UF/IFAS Extension.
 
 | # | Topic | Hook | Geographies |
 |---|---|---|---|
-| 01 | [Farm size, 1990–2025](01-farm-size/) | Fewer middle farms. More million-dollar farms. | [US](01-farm-size/us/) · [Florida](01-farm-size/states/fl/) · [Georgia](01-farm-size/states/ga/) · [states](01-farm-size/states/) |
+| 01 | [Farm size, 1990–2025](01-farm-size/) | Fewer middle farms. More million-dollar farms. | [US](01-farm-size/us/) · [Florida](01-farm-size/states/fl/) · [Georgia](01-farm-size/states/ga/) · [Louisiana](01-farm-size/states/la/) · [states](01-farm-size/states/) |
 
 ## How each story is organized
 
