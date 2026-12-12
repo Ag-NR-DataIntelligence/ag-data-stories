@@ -15,7 +15,7 @@ states/
 
 | State | Data | Video |
 |---|---|---|
-| *none yet* | | |
+| [Florida](fl/) (1945–2022, Census by acreage) | [DATA.md](fl/DATA.md) · [CSV](fl/data/) | *coming soon* |
 
 ## Notes for state data
 
