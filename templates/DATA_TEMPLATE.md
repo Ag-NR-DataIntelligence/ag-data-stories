@@ -1,4 +1,4 @@
-# <Topic>, <first year>–<last year>
+# <Topic>, <first year>–<last year> (<United States / State name>)
 
 <One sentence: what is counted, at what level (U.S. / state), from which program.>
 
@@ -34,4 +34,4 @@ Source: <agency, report>. Blank = not published.
 
 - <Agency>, *<Report>*: [<years>](<link>)
 
-Part of [Ag Data Stories](../README.md). Underlying USDA data are public domain; this compilation is shared under CC BY 4.0.
+Part of [Ag Data Stories](../../README.md) · [<Story>](../README.md)  <!-- states/<code>/: use ../../../README.md and ../../README.md -->. Underlying USDA data are public domain; this compilation is shared under CC BY 4.0.

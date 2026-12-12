@@ -1,0 +1,24 @@
+# 01 · Farm size · States
+
+One folder per state, named by its lowercase two-letter postal code, with the same layout as [`../us/`](../us/):
+
+```
+states/
+├── fl/
+│   ├── DATA.md
+│   └── data/*.csv
+├── ga/
+└── ...
+```
+
+## Available
+
+| State | Data | Video |
+|---|---|---|
+| *none yet* | | |
+
+## Notes for state data
+
+- NASS publishes annual farm counts by sales class for each state in *Farms and Land in Farms*, and the Census of Agriculture has state tables for acreage and sales class.
+- State estimates are often rounded (for example, to the nearest 100 farms) and some small classes are combined or withheld (D) to protect confidentiality. Keep those markers as published.
+- Use the same column names as the U.S. CSVs so files can be stacked across states.

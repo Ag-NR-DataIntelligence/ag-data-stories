@@ -4,9 +4,14 @@
 
 <What the data cover, in one sentence.>
 
-**[View the data → DATA.md](DATA.md)** · CSV files in [`data/`](data/)
+## Data by geography
 
-## Key numbers
+| Geography | Data | CSV | Video |
+|---|---|---|---|
+| [United States](us/) | [DATA.md](us/DATA.md) | [`us/data/`](us/data/) | *coming soon* |
+| States | see [`states/`](states/) | | |
+
+## Key numbers (United States)
 
 - <Finding 1, with years and units>
 - <Finding 2>
@@ -18,16 +23,13 @@
 - **Units:** <...>
 - **Estimates:** <...>
 
-## Files
+## Folder layout
 
-| File | Contents |
-|---|---|
-| [`DATA.md`](DATA.md) | All tables, notes and sources |
-| [`data/<file>.csv`](data/<file>.csv) | <...> |
-| [`video/script.md`](video/script.md) | Voiceover script |
-| [`video/description.md`](video/description.md) | YouTube description, chapters and tags |
+```
+NN-topic/
+├── README.md        this page
+├── us/              DATA.md, data/*.csv
+└── states/          one folder per state, named by postal code (fl/, ga/, ...)
+```
 
-## Video
-
-- YouTube: *coming soon*
-- YouTube Short / TikTok: *coming soon*
+<!-- Copy DATA_TEMPLATE.md into us/ and into each states/<code>/ folder. -->

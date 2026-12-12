@@ -1,4 +1,4 @@
-# U.S. Farm Numbers by Size Class, 1990–2025
+# U.S. Farm Numbers by Size Class, 1990–2025 (United States)
 
 Number of U.S. farms by **annual sales class** (USDA NASS annual estimates, 1990–2025) and by **acreage** and **sales class** (Census of Agriculture, 1992–2022). All figures are national totals and counts of farms.
 
@@ -114,4 +114,4 @@ $1M+ farms, Census to Census (adjusted): 26,435 (1997) → 28,673 (2002) → 55,
 - USDA NASS, [2012 Census of Agriculture, U.S. Table 2](https://agcensus.library.cornell.edu/wp-content/uploads/2012-United-States-st99_1_002_002.pdf) (Cornell archive)
 - USDA NASS, [2002 Census of Agriculture, U.S. Summary](https://agcensus.library.cornell.edu/wp-content/uploads/2002-United_States-2002-01-51-1.pdf) (Cornell archive)
 
-Part of [Ag Data Stories](../README.md). Underlying USDA data are public domain; this compilation is shared under CC BY 4.0.
+Part of [Ag Data Stories](../../README.md) · [01 Farm size](../README.md). Underlying USDA data are public domain; this compilation is shared under CC BY 4.0.

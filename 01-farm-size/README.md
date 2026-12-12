@@ -2,11 +2,16 @@
 
 **Fewer middle farms. More million-dollar farms.**
 
-U.S. farm counts by annual sales class (USDA NASS annual estimates, 1990–2025) and by acreage and sales class (Census of Agriculture, 1992–2022).
+Farm counts by annual sales class (USDA NASS annual estimates) and by acreage and sales class (Census of Agriculture).
 
-**[View the data → DATA.md](DATA.md)** · CSV files in [`data/`](data/)
+## Data by geography
 
-## Key numbers
+| Geography | Data | CSV | Video |
+|---|---|---|---|
+| [United States](us/) | [DATA.md](us/DATA.md) | [`us/data/`](us/data/) | *coming soon* |
+| States | see [`states/`](states/) | | |
+
+## Key numbers (United States)
 
 Since 1993 (nominal dollars):
 
@@ -20,23 +25,18 @@ By acreage, 1997 → 2022 Census (both coverage-adjusted): farms of 50–1,999 a
 
 - **Series breaks, not events:** 1993 (new farm definition), 2007 and 2022 (annual estimates reset to the Census).
 - **Nominal dollars:** sales classes are not inflation-adjusted, so rising prices move some farms into higher classes.
-- **Estimates:** 2008–2012 class counts above $10K are derived from NASS percentage shares; 2025 is a NASS modeled estimate.
-- **2018–2021** are shown as first published; NASS later revised them to the 2022 Census (see DATA.md).
+- **Estimates:** U.S. 2008–2012 class counts above $10K are derived from NASS percentage shares; 2025 is a NASS modeled estimate.
+- **2018–2021** are shown as first published; NASS later revised them to the 2022 Census (see each DATA.md).
 
-## Files
+## Folder layout
 
-| File | Contents |
-|---|---|
-| [`DATA.md`](DATA.md) | All tables, notes and sources |
-| [`data/annual_farms_by_sales_class.csv`](data/annual_farms_by_sales_class.csv) | Annual farms by sales class, 1990–2025 (incl. $1M+ from 2008) |
-| [`data/census_farms_by_acreage.csv`](data/census_farms_by_acreage.csv) | Census farms by acreage class, 1992–2022 |
-| [`data/census_farms_by_sales_class.csv`](data/census_farms_by_sales_class.csv) | Census farms by sales class, incl. $1M+ split (1997 adj. on) and $1M+ sub-classes (2007 on) |
-| [`video/script.md`](video/script.md) | Voiceover scripts (Short and long versions) |
-| [`video/description.md`](video/description.md) | YouTube description, chapters and tags |
+```
+01-farm-size/
+├── README.md        this page
+├── us/              United States
+│   ├── DATA.md
+│   └── data/*.csv
+└── states/          one folder per state, named by postal code (fl/, ga/, ...)
+```
 
-## Video
-
-- YouTube: *coming soon*
-- YouTube Short / TikTok: *coming soon*
-
-Voiceover is AI-generated (Kokoro TTS, Apache 2.0). Music is original.
+Voiceover in the videos is AI-generated (Kokoro TTS, Apache 2.0). Music is original.
