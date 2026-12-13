@@ -13,6 +13,7 @@ Farm counts by annual sales class (USDA NASS annual estimates) and by acreage an
 | [Florida](states/fl/) (1945–2022) | [DATA.md](states/fl/DATA.md) | [`states/fl/data/`](states/fl/data/) | *coming soon* |
 | [Georgia](states/ga/) (1945–2022) | [DATA.md](states/ga/DATA.md) | [`states/ga/data/`](states/ga/data/) | *coming soon* |
 | [Louisiana](states/la/) (1945–2022) | [DATA.md](states/la/DATA.md) | [`states/la/data/`](states/la/data/) | *coming soon* |
+| [All 50 states](states/50-states/) (2022, map) | [DATA.md](states/50-states/DATA.md) | [`states/50-states/data/`](states/50-states/data/) | *coming soon* |
 | Other states | see [`states/`](states/) | | |
 
 ## Key numbers (United States)

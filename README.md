@@ -8,7 +8,8 @@ Produced for UF/IFAS Extension.
 
 | # | Topic | Hook | Geographies |
 |---|---|---|---|
-| 01 | [Farm size, 1990–2025](01-farm-size/) | Fewer middle farms. More million-dollar farms. | [US](01-farm-size/us/) · [California](01-farm-size/states/ca/) · [Florida](01-farm-size/states/fl/) · [Georgia](01-farm-size/states/ga/) · [Louisiana](01-farm-size/states/la/) · [states](01-farm-size/states/) |
+| 01 | [Farm size, 1990–2025](01-farm-size/) | Fewer middle farms. More million-dollar farms. | [US](01-farm-size/us/) · [California](01-farm-size/states/ca/) · [Florida](01-farm-size/states/fl/) · [Georgia](01-farm-size/states/ga/) · [Louisiana](01-farm-size/states/la/) · [all 50 states, 2022](01-farm-size/states/50-states/) · [states](01-farm-size/states/) |
+| H1 | [Christmas tree farms by state, 2017–2022](h01-christmas-trees/) | 14.5 million trees cut. Over half from 2 states. | [all 50 states](h01-christmas-trees/states/50-states/) |
 
 ## How each story is organized
 
