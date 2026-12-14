@@ -1,0 +1,12 @@
+year,measure,average_age_years,note
+1978,principal operator (one per farm),50.3,
+1982,principal operator (one per farm),50.5,
+1987,principal operator (one per farm),52.0,
+1992,principal operator (one per farm),53.3,
+1997,principal operator (one per farm),54.3,1997 value as shown in the 2012 Census Highlights; the 2012 Census Table 1 also shows 54.0 for 1997 in its second 1997 column (likely the version not adjusted for coverage)
+2002,principal operator (one per farm),55.3,
+2007,principal operator (one per farm),57.1,
+2012,principal operator (one per farm),58.3,
+2012,all operators (up to 3 per farm),56.3,derived: 2017 average 57.5 minus the published 1.2-year increase
+2017,all producers (up to 4 per farm),57.5,
+2022,all producers (up to 4 per farm),58.1,
