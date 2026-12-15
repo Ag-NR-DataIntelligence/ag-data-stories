@@ -1,0 +1,20 @@
+# 10 · The cattle cycle: beef and dairy herds by state
+
+How many cattle, beef cows and milk cows each state has on January 1, from USDA NASS cattle estimates. One short video per state, then one long video per region.
+
+**Caveats**
+
+- January 1 inventory, thousand head. Beef and milk cows are cows that have calved.
+- Final estimates (revised after each Census of Agriculture) are used where they exist; the latest year is preliminary.
+- Some years are missing for some states where the NASS bulletin is not online; each DATA.md says which.
+- The national herd peaked in 1975, so "since 1975" changes start from a cycle peak.
+
+## Geographies
+
+| Region | State | Years | Hook |
+|---|---|---|---|
+| Southeast | [Florida](states/fl/) | 1971–75, 1980–2026 | About half the cattle of 1975. Still 9th in U.S. beef cows. |
+
+Next: Georgia, North Carolina, Arkansas, Kentucky (Southeast), then the Midwest. The NASS *Cattle* report due about January 30, 2027 adds 2027.
+
+Part of [Ag Data Stories](../README.md).
