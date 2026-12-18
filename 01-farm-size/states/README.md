@@ -16,6 +16,7 @@ states/
 | State | Data | Video |
 |---|---|---|
 | [All 50 states](50-states/) (2022 Census: avg size, farms by acreage) | [DATA.md](50-states/DATA.md) · [CSV](50-states/data/) | *coming soon* |
+| [Arkansas](ar/) (1945–2022, Census by acreage) | [DATA.md](ar/DATA.md) · [CSV](ar/data/) | *coming soon* |
 | [California](ca/) (1945–2022, Census by acreage) | [DATA.md](ca/DATA.md) · [CSV](ca/data/) | *coming soon* |
 | [Florida](fl/) (1945–2022, Census by acreage) | [DATA.md](fl/DATA.md) · [CSV](fl/data/) | *coming soon* |
 | [Georgia](ga/) (1945–2022, Census by acreage) | [DATA.md](ga/DATA.md) · [CSV](ga/data/) | *coming soon* |
