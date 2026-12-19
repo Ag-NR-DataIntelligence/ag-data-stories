@@ -6,6 +6,7 @@ How many cattle, beef cows and milk cows each state has on January 1, from USDA 
 
 - January 1 inventory, thousand head. Beef and milk cows are cows that have calved.
 - Final estimates (revised after each Census of Agriculture) are used where they exist; the latest year is preliminary.
+- From January 2025 NASS no longer publishes the beef/milk split for some states (e.g. North Carolina).
 - Some years are missing for some states where the NASS bulletin is not online; each DATA.md says which.
 - The national herd peaked in 1975, so "since 1975" changes start from a cycle peak.
 
@@ -15,7 +16,8 @@ How many cattle, beef cows and milk cows each state has on January 1, from USDA 
 |---|---|---|---|
 | Southeast | [Florida](states/fl/) | 1971–75, 1980–2026 | About half the cattle of 1975. Still 9th in U.S. beef cows. |
 | Southeast | [Georgia](states/ga/) | 1971–75, 1980–2026 | Beef cows −58% since 1975, the fewest on record; milk cows up since 2009. |
+| Southeast | [North Carolina](states/nc/) | 1971–75, 1980–2026 (beef/milk split to 2024) | 3 of 4 milk cows gone since 1971; all cattle at a record low. |
 
-Next: North Carolina, Arkansas, Kentucky (Southeast), then the Midwest. The NASS *Cattle* report due about January 30, 2027 adds 2027.
+Next: Arkansas, Kentucky (Southeast), then the Midwest. The NASS *Cattle* report due about January 30, 2027 adds 2027.
 
 Part of [Ag Data Stories](../README.md).
