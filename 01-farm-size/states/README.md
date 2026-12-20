@@ -20,6 +20,7 @@ states/
 | [California](ca/) (1945–2022, Census by acreage) | [DATA.md](ca/DATA.md) · [CSV](ca/data/) | *coming soon* |
 | [Florida](fl/) (1945–2022, Census by acreage) | [DATA.md](fl/DATA.md) · [CSV](fl/data/) | *coming soon* |
 | [Georgia](ga/) (1945–2022, Census by acreage) | [DATA.md](ga/DATA.md) · [CSV](ga/data/) | *coming soon* |
+| [Kentucky](ky/) (1945–2022, Census by acreage) | [DATA.md](ky/DATA.md) · [CSV](ky/data/) | *coming soon* |
 | [Louisiana](la/) (1945–2022, Census by acreage) | [DATA.md](la/DATA.md) · [CSV](la/data/) | *coming soon* |
 | [North Carolina](nc/) (1945–2022, Census by acreage) | [DATA.md](nc/DATA.md) · [CSV](nc/data/) | *coming soon* |
 
