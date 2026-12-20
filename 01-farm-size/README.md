@@ -16,6 +16,7 @@ Farm counts by annual sales class (USDA NASS annual estimates) and by acreage an
 | [Kentucky](states/ky/) (1945–2022) | [DATA.md](states/ky/DATA.md) | [`states/ky/data/`](states/ky/data/) | *coming soon* |
 | [Louisiana](states/la/) (1945–2022) | [DATA.md](states/la/DATA.md) | [`states/la/data/`](states/la/data/) | *coming soon* |
 | [North Carolina](states/nc/) (1945–2022) | [DATA.md](states/nc/DATA.md) | [`states/nc/data/`](states/nc/data/) | *coming soon* |
+| [Southeast region](regions/southeast/) (FL, GA, NC, AR, KY, LA compared) | [DATA.md](regions/southeast/DATA.md) | [`regions/southeast/data/`](regions/southeast/data/) | *coming soon* |
 | [All 50 states](states/50-states/) (2022, map) | [DATA.md](states/50-states/DATA.md) | [`states/50-states/data/`](states/50-states/data/) | *coming soon* |
 | Other states | see [`states/`](states/) | | |
 
