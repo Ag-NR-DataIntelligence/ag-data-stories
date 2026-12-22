@@ -17,8 +17,9 @@ How many cattle, beef cows and milk cows each state has on January 1, from USDA 
 | Southeast | [Arkansas](states/ar/) | 1971–75, 1980–2026 | Milk cows −98% since 1971 (97,000 → 2,000); beef cows −33% since 1975. |
 | Southeast | [Florida](states/fl/) | 1971–75, 1980–2026 | About half the cattle of 1975. Still 9th in U.S. beef cows. |
 | Southeast | [Georgia](states/ga/) | 1971–75, 1980–2026 | Beef cows −58% since 1975, the fewest on record; milk cows up since 2009. |
+| Southeast | [Kentucky](states/ky/) | 1971–75, 1980–2026 | Milk cows −89% since 1971 (333,000 → 38,000); beef cows −40% since 1975, the fewest on record; still 10th in U.S. beef cows. |
 | Southeast | [North Carolina](states/nc/) | 1971–75, 1980–2026 (beef/milk split to 2024) | 3 of 4 milk cows gone since 1971; all cattle at a record low. |
 
-Next: Kentucky (Southeast), then the Midwest. The NASS *Cattle* report due about January 30, 2027 adds 2027.
+Next: the Southeast regional video, then the Midwest (Iowa first). The NASS *Cattle* report due about January 30, 2027 adds 2027.
 
 Part of [Ag Data Stories](../README.md).
