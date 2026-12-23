@@ -1,0 +1,53 @@
+year,all_cattle_and_calves_1000head,beef_cows_1000head,milk_cows_1000head,all_cows_that_have_calved_1000head,source,status
+1971,7403,1693,486,2179,NASS Cattle Final Estimates 1970-75 (SB 589),final
+1972,7773,1770,465,2235,NASS Cattle Final Estimates 1970-75 (SB 589),final
+1973,7770,1820,442,2262,NASS Cattle Final Estimates 1970-75 (SB 589),final
+1974,7660,1770,410,2180,NASS Cattle Final Estimates 1970-75 (SB 589),final
+1975,7350,1835,405,2240,NASS Cattle Final Estimates 1970-75 (SB 589),final
+1980,7150,1751,367,2118,NASS Cattle Final Estimates 1980-83 (SB 720),final
+1981,7350,1842,370,2212,NASS Cattle Final Estimates 1980-83 (SB 720),final
+1982,6850,1754,370,2124,NASS Cattle Final Estimates 1980-83 (SB 720),final
+1983,6350,1518,362,1880,NASS Cattle Final Estimates 1980-83 (SB 720),final
+1984,5700,1417,358,1775,NASS Cattle Final Estimates 1984-88 (SB 798),final
+1985,5300,1275,345,1620,NASS Cattle Final Estimates 1984-88 (SB 798),final
+1986,4750,1170,360,1530,NASS Cattle Final Estimates 1984-88 (SB 798),final
+1987,4500,1132,308,1440,NASS Cattle Final Estimates 1984-88 (SB 798),final
+1988,4450,1151,299,1450,NASS Cattle Final Estimates 1984-88 (SB 798),final
+1989,4400,1150,290,1440,NASS Cattle Final Estimates 1989-93 (SB 905),final
+1990,4400,1115,285,1400,NASS Cattle Final Estimates 1989-93 (SB 905),final
+1991,4350,1115,275,1390,NASS Cattle Final Estimates 1989-93 (SB 905),final
+1992,4300,1110,270,1380,NASS Cattle Final Estimates 1989-93 (SB 905),final
+1993,4200,1095,265,1360,NASS Cattle Final Estimates 1989-93 (SB 905),final
+1994,4100,1075,265,1340,NASS Cattle Final Estimates 1994-98 (SB 953),final
+1995,4150,1090,250,1340,NASS Cattle Final Estimates 1994-98 (SB 953),final
+1996,3950,1055,245,1300,NASS Cattle Final Estimates 1994-98 (SB 953),final
+1997,3900,1045,235,1280,NASS Cattle Final Estimates 1994-98 (SB 953),final
+1998,3700,1005,225,1230,NASS Cattle Final Estimates 1994-98 (SB 953),final
+1999,3700,1020,220,1240,NASS Cattle Final Estimates 1999-2003 (SB 989),final
+2000,3700,1025,215,1240,NASS Cattle Final Estimates 1999-2003 (SB 989),final
+2001,3650,985,215,1200,NASS Cattle Final Estimates 1999-2003 (SB 989),final
+2002,3550,985,205,1190,NASS Cattle Final Estimates 1999-2003 (SB 989),final
+2003,3550,992,208,1200,NASS Cattle Final Estimates 1999-2003 (SB 989),final
+2004,3450,974,196,1170,NASS Cattle Final Estimates 2004-08 (SB 1019),final
+2005,3600,993,187,1180,NASS Cattle Final Estimates 2004-08 (SB 1019),final
+2006,3750,1000,200,1200,NASS Cattle Final Estimates 2004-08 (SB 1019),final
+2007,3900,1010,210,1220,NASS Cattle Final Estimates 2004-08 (SB 1019),final
+2008,4000,965,215,1180,NASS Cattle Final Estimates 2004-08 (SB 1019),final
+2009,3950,925,215,1140,NASS Cattle Final Estimates 2009-13 (SB 1034),final
+2010,3900,895,215,1110,NASS Cattle Final Estimates 2009-13 (SB 1034),final
+2011,3900,860,210,1070,NASS Cattle Final Estimates 2009-13 (SB 1034),final
+2012,3950,905,205,1110,NASS Cattle Final Estimates 2009-13 (SB 1034),final
+2013,3900,925,205,1130,NASS Cattle Final Estimates 2009-13 (SB 1034),final
+2014,3750,875,205,1080,NASS Cattle Final Estimates 2014-18 (SB 1053),final
+2015,3850,900,210,1110,NASS Cattle Final Estimates 2014-18 (SB 1053),final
+2016,3950,940,210,1150,NASS Cattle Final Estimates 2014-18 (SB 1053),final
+2017,3900,965,215,1180,NASS Cattle Final Estimates 2014-18 (SB 1053),final
+2018,4000,950,220,1170,NASS Cattle Final Estimates 2014-18 (SB 1053),final
+2019,3950,930,220,1150,NASS Cattle (Jan 2020),revised
+2020,3850,905,215,1120,NASS Cattle (Jan 2021),revised
+2021,3650,890,220,1110,NASS Cattle (Jan 2021),as first published
+2022,3860,905,225,1130,"NASS Iowa Field Office, Iowa Cattle (Jan 31 2023)",revised
+2023,3500,850,240,1090,NASS Cattle (Jan 2024),revised
+2024,3450,810,240,1050,NASS Cattle (Jan 2025),revised
+2025,3500,825,245,1070,NASS Cattle (Jan 2026),revised
+2026,3450,815,245,1060,NASS Cattle (Jan 30 2026),preliminary
