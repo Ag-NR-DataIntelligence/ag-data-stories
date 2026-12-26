@@ -56,7 +56,7 @@ Annual estimates are a different series from the Census (rounded, survey-based);
 ## 3. Context used in the video (cited, not proven causes of the farm counts)
 
 - Hogs: in 1982 about 80% of Iowa's hogs were on farms with fewer than 500 head; by 2012 over 40% were on farms with more than 2,000 head. "This shift in industry structure is largely driven by scale economies." ISU CARD, Ag Policy Review, Spring 2018: https://agpolicyreview.card.iastate.edu/spring-2018/environmental-regulation-hog-feeding-operations
-- Land value: Iowa statewide average $11,549 per acre in 2025 (ISU Land Value Survey): https://farmland.card.iastate.edu/files/inline-files/Iowa%20Land%20Value%20Survey%20News%20Release%202025.pdf
+- Land value: Iowa statewide average $11,912 per acre in 2026, up 3.1% and a record in nominal dollars (ISU Land Value Survey, announced Dec 8, 2026): https://farmland.card.iastate.edu/isu-land-value-survey-2026 . 2025: $11,549.
 - Tenure: 58% of Iowa farmland is under some form of rental agreement; landowners who do not farm hold 55% (ISU 2022 Farmland Ownership and Tenure Survey): https://agpolicyreview.card.iastate.edu/spring-2023/continuing-evolution-iowa-farmland-ownership-and-tenure-results-2022-survey
 - Iowa ranks first in the U.S. in hogs and pigs (2022 Census State Profile): https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Iowa/cp99019.pdf
 
