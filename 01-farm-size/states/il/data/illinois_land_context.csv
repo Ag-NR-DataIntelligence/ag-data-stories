@@ -1,0 +1,13 @@
+item,period,value,unit,source
+horses and mules on farms,1945,436072,head,1959 Census State Table 6
+horses and mules on farms,1954,82915,head,1959 Census State Table 6
+"land in farms with 1,000+ acres",2022,14789456,acres,2022 Census Table 71
+owned land in farms,2022,11607971,acres,2022 Census Table 75
+rented or leased land in farms,2022,14684070,acres,2022 Census Table 75
+farm real estate value,1970,490,$/acre,USDA NASS via farmdoc daily
+farm real estate value,2025,8930,$/acre,USDA NASS via farmdoc daily
+farm real estate value,2026,9250,$/acre,USDA NASS via farmdoc daily
+cropland cash rent,2025,264,$/acre,USDA NASS via farmdoc daily
+cropland cash rent,2026,261,$/acre,USDA NASS via farmdoc daily
+farms (NASS estimate),2025,69600,farms,"NASS Farms and Land in Farms, Feb 2026"
+land in farms (NASS estimate),2025,26100000,acres,"NASS Farms and Land in Farms, Feb 2026"
