@@ -1,0 +1,30 @@
+series,period,value,unit,source
+average steer carcass (dressed) weight,1964,662,lb,USDA NASS Livestock Slaughter; 1964 via Southern Ag Today; 2023 via Pro Farmer
+average steer carcass (dressed) weight,2023,908,lb,USDA NASS Livestock Slaughter; 1964 via Southern Ag Today; 2023 via Pro Farmer
+average steer carcass (dressed) weight,2024,931,lb,USDA NASS Livestock Slaughter; 1964 via Southern Ag Today; 2023 via Pro Farmer
+average steer carcass (dressed) weight,2025,955,lb,USDA NASS Livestock Slaughter; 1964 via Southern Ag Today; 2023 via Pro Farmer
+average steer carcass (dressed) weight,Nov 2025,984,lb,USDA NASS Livestock Slaughter; 1964 via Southern Ag Today; 2023 via Pro Farmer
+average steer carcass (dressed) weight,Nov 2026,998,lb,USDA NASS Livestock Slaughter; 1964 via Southern Ag Today; 2023 via Pro Farmer
+"cattle slaughter, January-November",2025,27215.3,"1,000 head","USDA NASS Livestock Slaughter, Dec 23 2026"
+"cattle slaughter, January-November",2026,25445.9,"1,000 head","USDA NASS Livestock Slaughter, Dec 23 2026"
+"beef production, January-November",2025,23703.5,million lb,"USDA NASS Livestock Slaughter, Dec 23 2026"
+"beef production, January-November",2026,22665.8,million lb,"USDA NASS Livestock Slaughter, Dec 23 2026"
+beef imports (f = forecast),2025,5388,million lb,"USDA ERS LDP-M-390, Dec 2026"
+beef imports (f = forecast),2026f,6441,million lb,"USDA ERS LDP-M-390, Dec 2026"
+beef production (f = forecast),2025,26003,million lb,"USDA ERS LDP-M-390, Dec 2026"
+beef production (f = forecast),2026f,24832,million lb,"USDA ERS LDP-M-390, Dec 2026"
+beef production (f = forecast),2027f,24540,million lb,"USDA ERS LDP-M-390, Dec 2026"
+"beef per person, retail weight (f = forecast)",2025,59.2,lb,"USDA ERS LDP-M-390, Dec 2026"
+"beef per person, retail weight (f = forecast)",2026f,59.1,lb,"USDA ERS LDP-M-390, Dec 2026"
+"beef per person, retail weight (f = forecast)",2027f,58.1,lb,"USDA ERS LDP-M-390, Dec 2026"
+"100% ground beef, U.S. city average price",Nov 2019,3.81,$/lb,BLS APU0000703112
+"100% ground beef, U.S. city average price",Nov 2022,4.85,$/lb,BLS APU0000703112
+"100% ground beef, U.S. city average price",Nov 2025,6.54,$/lb,BLS APU0000703112
+"100% ground beef, U.S. city average price",Aug 2026,6.92,$/lb,BLS APU0000703112
+"100% ground beef, U.S. city average price",Nov 2026,6.76,$/lb,BLS APU0000703112
+"all cattle and calves, January 1",1975,132.0,million head,USDA NASS Cattle; 1975 via UADA Extension
+"all cattle and calves, January 1",2026,86.155,million head,USDA NASS Cattle; 1975 via UADA Extension
+"wholesale ground beef, 73% lean",Christmas week 2025,3.08,$/lb,"USDA weighted averages via Rural Radio Network, Dec 28 2026"
+"wholesale ground beef, 73% lean",Christmas week 2026,2.19,$/lb,"USDA weighted averages via Rural Radio Network, Dec 28 2026"
+"wholesale ground beef, 81% lean",Christmas week 2025,3.46,$/lb,"USDA weighted averages via Rural Radio Network, Dec 28 2026"
+"wholesale ground beef, 81% lean",Christmas week 2026,2.83,$/lb,"USDA weighted averages via Rural Radio Network, Dec 28 2026"
