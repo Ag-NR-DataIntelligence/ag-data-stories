@@ -16,6 +16,7 @@ How many cattle, beef cows and milk cows each state has on January 1, from USDA 
 |---|---|---|---|
 | Midwest | [Nebraska](states/ne/) | 1971–75, 1980–2026 | #1 in cattle on feed (2.8M) with a third fewer beef cows than 1975; on feed > beef cows every year since 1985. |
 | Midwest | [Illinois](states/il/) | 1971–75, 1980–2026 | 7 in 10 cattle gone since 1971 (3.3M → 0.98M); the U.S. lost 1 in 4. |
+| Midwest | [Minnesota](states/mn/) | 1971–75, 1980–2026 | Milk cows down 52% since 1971, while South Dakota's herd tripled since 2004. |
 | Midwest | [Iowa](states/ia/) | 1971–75, 1980–2026 | Less than half the cattle of 1971 (7.4M → 3.45M); beef cows −56% since 1981; milk cows +31% since their 2005 low. |
 | Southeast | [Arkansas](states/ar/) | 1971–75, 1980–2026 | Milk cows −98% since 1971 (97,000 → 2,000); beef cows −33% since 1975. |
 | Southeast | [Florida](states/fl/) | 1971–75, 1980–2026 | About half the cattle of 1975. Still 9th in U.S. beef cows. |

@@ -1,0 +1,17 @@
+item,state,year,value,unit,source
+farms with milk cows,MN,1992,13380,farms,USDA Census of Agriculture
+farms with milk cows,MN,1997,9603,farms,USDA Census of Agriculture
+farms with milk cows,MN,2002,6474,farms,USDA Census of Agriculture
+farms with milk cows,MN,2022,2185,farms,USDA Census of Agriculture
+average milk cows during year,MN,1971,942,"1,000 head",NASS Milk Final Estimates 1970-74
+milk per cow,MN,1971,10210,pounds,NASS Milk Final Estimates 1970-74
+milk production,MN,1971,9618,million pounds,NASS Milk Final Estimates 1970-74
+average milk cows during year,MN,2025,447,"1,000 head","NASS Milk Production, Disposition, and Income 2025 Summary"
+milk per cow,MN,2025,23749,pounds,"NASS Milk Production, Disposition, and Income 2025 Summary"
+milk production,MN,2025,10616,million pounds,"NASS Milk Production, Disposition, and Income 2025 Summary"
+average milk cows during year,SD,1971,180,"1,000 head",NASS Milk Final Estimates 1970-74
+milk per cow,SD,1971,8733,pounds,NASS Milk Final Estimates 1970-74
+milk production,SD,1971,1572,million pounds,NASS Milk Final Estimates 1970-74
+average milk cows during year,SD,2025,232,"1,000 head","NASS Milk Production, Disposition, and Income 2025 Summary"
+milk per cow,SD,2025,23366,pounds,"NASS Milk Production, Disposition, and Income 2025 Summary"
+milk production,SD,2025,5421,million pounds,"NASS Milk Production, Disposition, and Income 2025 Summary"
