@@ -1,0 +1,10 @@
+item,year,value,unit,source
+"market value of land and buildings, average",1969,226,$/acre (nominal),"1992 Census of Agriculture, Minnesota, Table 1"
+"market value of land and buildings, average",1974,429,$/acre (nominal),"1992 Census of Agriculture, Minnesota, Table 1"
+"market value of land and buildings, average",1978,898,$/acre (nominal),"1992 Census of Agriculture, Minnesota, Table 1"
+"market value of land and buildings, average",1982,1165,$/acre (nominal),"1992 Census of Agriculture, Minnesota, Table 1"
+"market value of land and buildings, average",1987,700,$/acre (nominal),"1992 Census of Agriculture, Minnesota, Table 1"
+"market value of land and buildings, average",1992,910,$/acre (nominal),"1992 Census of Agriculture, Minnesota, Table 1"
+"land in farms with 1,000+ acres",2022,14248061,acres,2022 Census Table 71
+farms (NASS estimate),2025,64000,farms,"Farms and Land in Farms, Feb 2026"
+land in farms (NASS estimate),2025,25300000,acres,"Farms and Land in Farms, Feb 2026"

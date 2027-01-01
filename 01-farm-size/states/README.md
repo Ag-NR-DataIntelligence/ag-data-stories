@@ -24,6 +24,7 @@ states/
 | [Illinois](il/) (1945–2022, Census by acreage) | [DATA.md](il/DATA.md) · [CSV](il/data/) | *coming soon* |
 | [Kentucky](ky/) (1945–2022, Census by acreage) | [DATA.md](ky/DATA.md) · [CSV](ky/data/) | *coming soon* |
 | [Louisiana](la/) (1945–2022, Census by acreage) | [DATA.md](la/DATA.md) · [CSV](la/data/) | *coming soon* |
+| [Minnesota](mn/) (1945–2022, Census by acreage, farms by legal status) | [DATA.md](mn/DATA.md) · [CSV](mn/data/) | *coming soon* |
 | [Nebraska](ne/) (1945–2022, Census by acreage, irrigated land) | [DATA.md](ne/DATA.md) · [CSV](ne/data/) | *coming soon* |
 | [North Carolina](nc/) (1945–2022, Census by acreage) | [DATA.md](nc/DATA.md) · [CSV](nc/data/) | *coming soon* |
 
