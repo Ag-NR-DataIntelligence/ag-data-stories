@@ -1,0 +1,13 @@
+item,period,value,unit,source
+farms with milk cows,2002,1042,farms,"USDA Census of Agriculture, via Kansas Statistical Abstract 2025"
+farms with milk cows,2007,776,farms,"USDA Census of Agriculture, via Kansas Statistical Abstract 2025"
+farms with milk cows,2012,858,farms,"USDA Census of Agriculture, via Kansas Statistical Abstract 2025"
+farms with milk cows,2017,639,farms,"USDA Census of Agriculture, via Kansas Statistical Abstract 2025"
+farms with milk cows,2022,501,farms,"USDA Census of Agriculture, via Kansas Statistical Abstract 2025"
+average milk cows during month,Oct 2025,221,"1,000 head","NASS Milk Production, Nov 20 2026"
+average milk cows during month,Oct 2026,247,"1,000 head","NASS Milk Production, Nov 20 2026"
+milk production,Oct 2025,446,million pounds,"NASS Milk Production, Nov 20 2026"
+milk production,Oct 2026,501,million pounds,"NASS Milk Production, Nov 20 2026"
+"average yearly groundwater change, southwest Kansas (GMD 3)",1996-2025,-1.66,feet per year,"Kansas Geological Survey, Apr 2 2026 (preliminary)"
+"groundwater change, southwest Kansas (GMD 3)",2025,-0.62,feet,"Kansas Geological Survey, Apr 2 2026 (preliminary)"
+milk cows needed to supply the Dodge City cheese plant (expert estimate),2022,110,"1,000 head","Mike Brouk, Kansas State University, in Kansas News Service, Oct 2022"

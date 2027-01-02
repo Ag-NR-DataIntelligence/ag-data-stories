@@ -18,6 +18,7 @@ How many cattle, beef cows and milk cows each state has on January 1, from USDA 
 | Midwest | [Illinois](states/il/) | 1971–75, 1980–2026 | 7 in 10 cattle gone since 1971 (3.3M → 0.98M); the U.S. lost 1 in 4. |
 | Midwest | [Minnesota](states/mn/) | 1971–75, 1980–2026 | Milk cows down 52% since 1971, while South Dakota's herd tripled since 2004. |
 | Midwest | [Iowa](states/ia/) | 1971–75, 1980–2026 | Less than half the cattle of 1971 (7.4M → 3.45M); beef cows −56% since 1981; milk cows +31% since their 2005 low. |
+| Midwest | [Kansas](states/ks/) | 1971–75, 1980–2026 | Beef cows −44% since 1974, the fewest in the series; milk cows nearly tripled since 1994 (77,000 → 225,000). |
 | Southeast | [Arkansas](states/ar/) | 1971–75, 1980–2026 | Milk cows −98% since 1971 (97,000 → 2,000); beef cows −33% since 1975. |
 | Southeast | [Florida](states/fl/) | 1971–75, 1980–2026 | About half the cattle of 1975. Still 9th in U.S. beef cows. |
 | Southeast | [Georgia](states/ga/) | 1971–75, 1980–2026 | Beef cows −58% since 1975, the fewest on record; milk cows up since 2009. |
@@ -26,6 +27,6 @@ How many cattle, beef cows and milk cows each state has on January 1, from USDA 
 
 **Regions:** [Southeast](regions/southeast/) (FL, GA, NC, AR, KY): about half the cattle of 1975; beef cows −40% (1975–2024); milk cows −71% (1971–2024).
 
-Next in the Midwest: Minnesota, Kansas. The NASS *Cattle* report due about January 30, 2027 adds 2027.
+Next: the Midwest region. The NASS *Cattle* report due about January 30, 2027 adds 2027.
 
 Part of [Ag Data Stories](../README.md).
